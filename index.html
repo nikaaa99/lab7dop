@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#050505">
+  <title>Nika — Creative Designer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- ИНТЕРАКТИВНЫЙ ФОН -->
+  <div class="interactive-bg">
+    <div class="bg-gradient" id="bgGradient"></div>
+    <div class="floating-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+      <div class="shape shape-4"></div>
+      <div class="shape shape-5"></div>
+    </div>
+  </div>
+
+  <div class="bg-spotlight" id="spotlight"></div>
+  <div class="noise"></div>
+
+  <header class="header">
+    <a class="logo" href="#home">N<span>.</span></a>
+    <nav class="nav" id="nav">
+      <a href="#achievements">Мой путь</a>
+      <a href="#technologies">Технологии</a>
+      <a href="#playground">Процесс</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Меню">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="hero-text">
+          
+           
+          </div>
+
+          <h1 class="hero-title">
+            <span class="line"><span class="word">Привет,</span></span>
+            <span class="line"><span class="word">я <span class="accent">Ника</span></span></span>
+          </h1>
+
+          <p class="hero-desc reveal" style="transition-delay: 0.3s;">
+            Начинающий дизайнер, который превращает идеи
+            в красивые и удобные цифровые пространства
+          </p>
+
+         <div class="hero-actions reveal" style="transition-delay: 0.4s;">
+  <a href="#achievements" class="btn btn-primary magnetic-btn">
+    <span class="btn-label">Мой путь</span>
+    <span class="btn-icon">↓</span>
+    <span class="btn-shine"></span>
+  </a>
+
+  <a href="https://t.me/vvlsslv" target="_blank" rel="noopener noreferrer" class="btn btn-primary magnetic-btn">
+    <span class="btn-label">Написать мне</span>
+    <span class="btn-icon">↗</span>
+    <span class="btn-shine"></span>
+  </a>
+</div>
+  
+</div>
+        </div>
+      </div>
+
+      <!-- БЕЙДЖ -->
+      <div class="badge-scene reveal" style="transition-delay: 0.2s;">
+        <div class="badge-card" id="badgeCard">
+          <div class="badge-inner">
+            <div class="badge-face badge-face--front">
+              <div class="badge-frame">
+                <div class="badge-hole">
+                  <div class="badge-hole-inner"></div>
+                </div>
+                <img class="badge-photo" src="images/ya.PNG" alt="Фотография Ники" draggable="false">
+                <span class="badge-glare" aria-hidden="true"></span>
+                <span class="badge-glare badge-glare--soft" aria-hidden="true"></span>
+              </div>
+            </div>
+
+            <div class="badge-face badge-face--back">
+              <div class="badge-frame badge-frame--back">
+                <div class="badge-hole">
+                  <div class="badge-hole-inner"></div>
+                </div>
+                <div class="badge-back-content">
+                  <span class="badge-back-logo">N.</span>
+                  <span class="badge-back-name">NIKA</span>
+                  <span class="badge-back-role">Creative Designer</span>
+                  <span class="badge-back-line"></span>
+                  <span class="badge-back-note">Thank you ✳</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- МОЙ ПУТЬ -->
+    <section class="achievements section" id="achievements">
+      <div class="section-top reveal">
+        <span class="section-label">01 — MY JOURNEY</span>
+        <span class="section-note">Маленькие и большие победы</span>
+      </div>
+      <h2 class="section-title reveal">Мой <span class="accent">путь</span></h2>
+      <div class="timeline">
+        <article class="timeline-item timeline-item--clickable reveal" data-photo="images/piano.PNG" tabindex="0" role="button">
+          <div class="timeline-marker">✳</div>
+          <div class="timeline-content">
+            <span class="timeline-category">CREATIVITY</span>
+            <h3>Музыкальное образование</h3>
+            <p>Окончила музыкальную школу по классу фортепиано. Научилась терпению, дисциплине и чувствовать настроение</p>
+            <span class="timeline-hint">Нажми, чтобы посмотреть фото ↗</span>
+          </div>
+          <span class="timeline-side">01</span>
+        </article>
+        <article class="timeline-item timeline-item--clickable reveal" data-photo="images/academy.JPG" tabindex="0" role="button">
+          <div class="timeline-marker">✳</div>
+          <div class="timeline-content">
+            <span class="timeline-category">EDUCATION</span>
+            <h3>Новый этап в Академии</h3>
+            <p>Поступила в Академию управления и открыла для себя новые направления, знания и возможности</p>
+            <span class="timeline-hint">Нажми, чтобы посмотреть фото ↗</span>
+          </div>
+          <span class="timeline-side">02</span>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-marker">✳</div>
+          <div class="timeline-content">
+            <span class="timeline-category">DIGITAL DESIGN</span>
+            <h3>Первые проекты в дизайне</h3>
+            <p>Осваиваю Figma, изучаю UI/UX и учусь создавать гармоничные цифровые интерфейсы</p>
+          </div>
+          <span class="timeline-side">03</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ТЕХНОЛОГИИ -->
+    <section class="technologies section" id="technologies">
+      <div class="section-top reveal">
+        <span class="section-label">02 — MY TECHNOLOGIES</span>
+        <span class="section-note">Инструменты и навыки</span>
+      </div>
+      <div class="technologies-heading reveal">
+        <h2 class="section-title">Технологии,<br>которыми <span class="accent">владею</span></h2>
+      </div>
+      <div class="technologies-grid">
+        <article class="technology-card reveal">
+          <div class="technology-card-top">
+            <span class="technology-number">01 / CODE</span>
+            <span class="technology-icon technology-icon--html"><svg viewBox="0 0 24 24" fill="none"><path d="M3 2L5.16 21.3L12 23L18.84 21.3L21 2H3Z" fill="#E44D26"/><path d="M12 21.2L17.6 19.7L19.5 4.2H12V21.2Z" fill="#F16529"/><path d="M12 9.6H8.1L7.8 6.3H12V3.3H4.6L5.5 13.3H12V9.6Z" fill="#EBEBEB"/><path d="M12 16.6L8.7 15.7L8.4 12.6H5.3L5.9 18.4L12 20V16.6Z" fill="#FFF"/><path d="M12 9.6V13.3H15.2L14.9 16.6L12 17.5V21L16.5 19.7L17.1 13.3L17.7 6.3H12V9.6Z" fill="#FFF"/></svg></span>
+          </div>
+          <div class="technology-info"><h3>HTML5</h3><p>Структура и содержание веб-страниц. Создание основы сайта</p></div>
+          <span class="technology-tag">MARKUP</span>
+        </article>
+        <article class="technology-card reveal">
+          <div class="technology-card-top">
+            <span class="technology-number">02 / STYLE</span>
+            <span class="technology-icon technology-icon--css"><svg viewBox="0 0 24 24" fill="none"><path d="M3 2L5.16 21.3L12 23L18.84 21.3L21 2H3Z" fill="#1572B6"/><path d="M12 21.2L17.6 19.7L19.5 4.2H12V21.2Z" fill="#33A9DC"/><path d="M12 9.6H8.1L7.8 6.3H12V3.3H4.6L5.5 13.3H12V9.6Z" fill="#EBEBEB"/><path d="M12 16.6L8.7 15.7L8.4 12.6H5.3L5.9 18.4L12 20V16.6Z" fill="#FFF"/><path d="M12 9.6V13.3H15.2L14.9 16.6L12 17.5V21L16.5 19.7L17.1 13.3L17.7 6.3H12V9.6Z" fill="#FFF"/></svg></span>
+          </div>
+          <div class="technology-info"><h3>CSS3</h3><p>Стилизация страниц, адаптивная вёрстка, анимации и эффекты</p></div>
+          <span class="technology-tag">STYLING</span>
+        </article>
+        <article class="technology-card reveal">
+          <div class="technology-card-top">
+            <span class="technology-number">03 / INTERACTION</span>
+            <span class="technology-icon technology-icon--js"><svg viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="4" fill="#F7DF1E"/><path d="M10.5 16.5C10.5 18.1 9.4 19 7.8 19C6.5 19 5.5 18.3 5 17.2L6.5 16.2C6.8 16.8 7.2 17.2 7.8 17.2C8.4 17.2 8.7 16.9 8.7 16.3V11H10.5V16.5Z" fill="#000"/><path d="M15.3 19C13.7 19 12.5 18.1 11.9 16.8L13.4 15.9C13.9 16.7 14.6 17.2 15.5 17.2C16.3 17.2 16.8 16.8 16.8 16.2C16.8 15.5 16.3 15.3 15.2 14.8L14.7 14.6C13.1 13.9 12.1 13 12.1 11.5C12.1 10.1 13.1 9 15 9C16.4 9 17.4 9.6 18.1 10.7L16.6 11.7C16.2 11 15.6 10.7 15 10.7C14.3 10.7 13.9 11.1 13.9 11.6C13.9 12.2 14.3 12.5 15.3 13L15.8 13.2C17.7 14 18.6 14.9 18.6 16.4C18.6 18 17.3 19 15.3 19Z" fill="#000"/></svg></span>
+          </div>
+          <div class="technology-info"><h3>JavaScript</h3><p>Интерактивность, динамические элементы и оживление интерфейсов</p></div>
+          <span class="technology-tag">DEVELOPMENT</span>
+        </article>
+        <article class="technology-card reveal">
+          <div class="technology-card-top">
+            <span class="technology-number">04 / DESIGN</span>
+            <span class="technology-icon technology-icon--figma"><span></span><span></span><span></span><span></span><span></span></span>
+          </div>
+          <div class="technology-info"><h3>Figma</h3><p>Создание макетов, прототипов и продумывание дизайна интерфейсов</p></div>
+          <span class="technology-tag">UI / UX DESIGN</span>
+        </article>
+        <article class="technology-card reveal">
+          <div class="technology-card-top">
+            <span class="technology-number">05 / VERSION CONTROL</span>
+            <span class="technology-icon technology-icon--github"><svg viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.475 2 2 6.475 2 12C2 16.425 4.8625 20.1625 8.8375 21.4875C9.3375 21.575 9.525 21.275 9.525 21.0125C9.525 20.775 9.5125 19.9875 9.5125 19.15C7 19.625 6.35 18.5625 6.15 17.9875C6.0375 17.7 5.55 16.8125 5.125 16.575C4.775 16.3875 4.275 15.9125 5.1125 15.9C5.9 15.8875 6.4625 16.65 6.65 16.95C7.55 18.4625 9 18.025 9.5625 17.7625C9.65 17.1125 9.9125 16.6625 10.2 16.4125C8 16.1625 5.7 15.3 5.7 11.475C5.7 10.3875 6.0875 9.4875 6.725 8.7875C6.625 8.5375 6.275 7.5125 6.825 6.1375C6.825 6.1375 7.6625 5.875 9.525 7.1625C10.325 6.9375 11.175 6.825 12.025 6.825C12.875 6.825 13.725 6.9375 14.525 7.1625C16.3875 5.8625 17.225 6.1375 17.225 6.1375C17.775 7.5125 17.425 8.5375 17.325 8.7875C17.9625 9.4875 18.35 10.375 18.35 11.475C18.35 15.3125 16.0375 16.1625 13.8375 16.4125C14.2 16.725 14.5125 17.325 14.5125 18.2625C14.5125 19.6 14.5 20.675 14.5 21.0125C14.5 21.275 14.6875 21.5875 15.1875 21.4875C19.1625 20.1625 22 16.425 22 12C22 6.475 17.525 2 12 2Z" fill="#fff"/></svg></span>
+          </div>
+          <div class="technology-info"><h3>GitHub</h3><p>Хранение проектов, работа с кодом и публикация сайтов</p></div>
+          <span class="technology-tag">REPOSITORY</span>
+        </article>
+        <article class="technology-card reveal">
+          <div class="technology-card-top">
+            <span class="technology-number">06 / WORKSPACE</span>
+            <span class="technology-icon technology-icon--vscode"><svg viewBox="0 0 24 24" fill="none"><path d="M22.1 2.2L16 1L7 9.5L3.3 6.7C3 6.5 2.5 6.5 2.2 6.8L1.1 7.7C0.8 7.9 0.7 8.4 1 8.7L4 12L1 15.3C0.7 15.6 0.8 16.1 1.1 16.3L2.2 17.2C2.5 17.5 3 17.5 3.3 17.3L7 14.5L16 23L22.1 21.8C22.6 21.7 23 21.3 23 20.8V3.2C23 2.7 22.6 2.3 22.1 2.2ZM17 17.5L10.5 12L17 6.5V17.5Z" fill="#007ACC"/></svg></span>
+          </div>
+          <div class="technology-info"><h3>VS Code</h3><p>Среда разработки, в которой я пишу и редактирую код</p></div>
+          <span class="technology-tag">CODE EDITOR</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ИНТЕРАКТИВ: СЛАЙДЕР ДО/ПОСЛЕ -->
+    <section class="playground section" id="playground">
+      <div class="section-top reveal">
+        <span class="section-label">03 — DESIGN PROCESS</span>
+        <span class="section-note">От скетча до пикселя</span>
+      </div>
+
+      <div class="playground-header reveal">
+        <h2 class="section-title">Магия <span class="accent">превращения</span></h2>
+        <p class="playground-desc">Потяни за ползунок, чтобы увидеть, как абстрактная структура превращается в живой, дышащий интерфейс.</p>
+      </div>
+
+      <div class="comparison-slider reveal" id="comparisonSlider">
+        <div class="slider-label label-wireframe">WIREFRAME</div>
+        <div class="slider-label label-final">FINAL DESIGN</div>
+
+        <div class="slider-layer slider-final">
+          <div class="mock-device">
+            <div class="mock-header">
+              <div class="mock-avatar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+              </div>
+              <div class="mock-info">
+                <div class="mock-name">Nika Design</div>
+                <div class="mock-status">Online</div>
+              </div>
+              <div class="mock-dots">•••</div>
+            </div>
+            
+            <div class="mock-stats">
+              <div class="stat-card">
+                <div class="stat-icon">📈</div>
+                <div class="stat-value">+128%</div>
+                <div class="stat-label">Рост конверсии</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-icon">👁</div>
+                <div class="stat-value">45.2K</div>
+                <div class="stat-label">Просмотров</div>
+              </div>
+            </div>
+
+            <div class="mock-list">
+              <div class="list-item">
+                <div class="list-icon">🎨</div>
+                <div class="list-text">
+                  <div class="list-title">UI Kit v2.0</div>
+                  <div class="list-subtitle">Обновлено сегодня</div>
+                </div>
+              </div>
+              <div class="list-item">
+                <div class="list-icon">⚡</div>
+                <div class="list-text">
+                  <div class="list-title">Анимации</div>
+                  <div class="list-subtitle">В процессе</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-layer slider-wireframe" id="wireframeLayer">
+          <div class="mock-device wireframe-mode">
+            <div class="mock-header">
+              <div class="mock-avatar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+              </div>
+              <div class="mock-info">
+                <div class="mock-name"></div>
+                <div class="mock-status"></div>
+              </div>
+              <div class="mock-dots"></div>
+            </div>
+            
+            <div class="mock-stats">
+              <div class="stat-card"></div>
+              <div class="stat-card"></div>
+            </div>
+
+            <div class="mock-list">
+              <div class="list-item">
+                <div class="list-icon"></div>
+                <div class="list-text">
+                  <div class="list-title"></div>
+                  <div class="list-subtitle"></div>
+                </div>
+              </div>
+              <div class="list-item">
+                <div class="list-icon"></div>
+                <div class="list-text">
+                  <div class="list-title"></div>
+                  <div class="list-subtitle"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-handle" id="sliderHandle">
+          <div class="slider-button">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/><path d="m15 18-6-6 6-6"/></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- КОНТАКТЫ -->
+    <section class="contact section" id="contact">
+      <div class="section-top reveal">
+        <span class="section-label">04 — LET'S CONNECT</span>
+        <span class="section-note">Буду рада знакомству</span>
+      </div>
+      <div class="contact-content reveal">
+        <h2>Давай<br><span class="accent">общаться</span><b>!</b></h2>
+        <a class="contact-mail-btn magnetic-btn" href="mailto:latoshnika1@gmail.com">
+          <span>Связаться</span>
+          <span class="mail-arrow">↗</span>
+        </a>
+      </div>
+      <div class="socials reveal">
+        <a href="https://www.instagram.com/latosh.d" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="magnetic-btn">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle class="icon-fill" cx="18" cy="6" r="1"></circle></svg>
+        </a>
+        <a href="https://youtube.com/channel/UCzPhBw-UntNb7VhjN_mLgDQ" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="magnetic-btn">
+          <svg viewBox="0 0 24 24"><path d="M22 12s0-3.5-.45-5.15a2.8 2.8 0 0 0-1.97-1.97C17.85 4.4 12 4.4 12 4.4s-5.85 0-7.58.48a2.8 2.8 0 0 0-1.97 1.97C2 8.5 2 12 2 12s0 3.5.45 5.15a2.8 2.8 0 0 0 1.97 1.97c1.73.48 7.58.48 7.58.48s5.85 0 7.58-.48a2.8 2.8 0 0 0 1.97-1.97C22 15.5 22 12 22 12Z"></path><path class="icon-fill" d="m10 15.5 5-3.5-5-3.5z"></path></svg>
+        </a>
+        <a href="https://t.me/vvlsslv" target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="magnetic-btn">
+          <svg viewBox="0 0 24 24"><path d="m22 3-3.3 18-7-5.2-3.8 3.6.6-6.4L19 5.1 6.4 11.9 2 10.3 22 3Z"></path></svg>
+        </a>
+      </div>
+      <footer class="footer">
+        <span>© 2026 NIKA</span>
+        <span>MADE WITH CURIOSITY ✳</span>
+        <a href="#home">НАВЕРХ ↑</a>
+      </footer>
+    </section>
+  </main>
+
+  <div class="photo-modal" id="photoModal" aria-hidden="true">
+    <div class="photo-modal__overlay"></div>
+    <div class="photo-modal__content" role="dialog" aria-modal="true">
+      <button class="photo-modal__close" id="photoModalClose" aria-label="Закрыть" type="button">&times;</button>
+      <img src="" alt="Фотография достижения" id="modalImage">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
